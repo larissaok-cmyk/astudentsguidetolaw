@@ -10,7 +10,7 @@
 				padding-top: 80px !important;
 				padding-bottom: 40px !important;
 				font-family: Arial, sans-serif;
-			}
+				/* Top Navigation Bar Styles */
 			#top-bar {
 				position: fixed !important;
 				top: 0 !important;
@@ -22,7 +22,7 @@
 				z-index: 99999 !important;
 				display: flex !important;
 				align-items: center !important;
-				justify-content: space-between !important;
+				justify-content: flex-end !important;
 				padding: 0 2em !important;
 			}
 			#top-bar ul {
@@ -33,23 +33,28 @@
 				flex-direction: row !important;
 				gap: 1.8em !important;
 			}
+			#top-bar li {
+				display: inline-block !important;
+				margin: 0 !important;
+				padding: 0 !important;
+				list-style: none !important;
+			}
+			#top-bar li::before {
+				display: none !important;
+			}
 			#top-bar a {
 				text-decoration: none !important;
 				font-weight: 600 !important;
 				font-size: 0.9em !important;
 				color: #444444 !important;
+				border-bottom: none !important;
+				letter-spacing: 0.5px !important;
+				transition: color 0.2s ease !important;
 			}
 			#top-bar a:hover {
 				color: #6B1D2F !important;
 			}
-			.content-container {
-				max-width: 800px;
-				margin: 40px auto;
-				padding: 20px;
-			}
-			h1 {
-				color: #6B1D2F;
-			}
+			
 		</style>
 	</head>
 	
