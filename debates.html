@@ -12,6 +12,8 @@
 				font-family: Arial, sans-serif;
 				box-sizing: border-box;
 			}
+
+			/* Top Navigation Bar Styles */
 			#top-bar {
 				position: fixed !important;
 				top: 0 !important;
@@ -35,11 +37,23 @@
 				flex-direction: row !important;
 				gap: 1.8em !important;
 			}
+			#top-bar li {
+				display: inline-block !important;
+				margin: 0 !important;
+				padding: 0 !important;
+				list-style: none !important;
+			}
+			#top-bar li::before {
+				display: none !important;
+			}
 			#top-bar a {
 				text-decoration: none !important;
 				font-weight: 600 !important;
 				font-size: 0.9em !important;
 				color: #444444 !important;
+				border-bottom: none !important;
+				letter-spacing: 0.5px !important;
+				transition: color 0.2s ease !important;
 			}
 			#top-bar a:hover {
 				color: #6B1D2F !important;
