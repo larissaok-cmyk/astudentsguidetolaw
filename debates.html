@@ -119,22 +119,28 @@
 	<body>
 
 		<!-- Top Navigation Bar -->
-		<nav id="top-bar">
-			<div class="logo-container">
-				<a href="index.html">
-					<img src="new logo.jpg" alt="Logo" style="height: 30px; width: auto; display: block;" />
-				</a>
-			</div>
-			<ul>
-				<li><a href="index.html">Home</a></li>
-				<li><a href="documents.html">Documents</a></li>
-				<li><a href="debates.html">Debates</a></li>
-				<li><a href="toolbox.html">Legal Toolbox</a></li>
-				<li><a href="rights.html">Your Rights</a></li>
-				<li><a href="contacts.html">Contacts</a></li>
-				<li><a href="the-team.html">The Team</a></li>
-			</ul>
-		</nav>
+<nav id="top-bar">
+	<div class="logo-container">
+		<a href="index.html">
+			<img src="new logo.jpg" alt="Logo" style="height: 30px; width: auto; display: block;" />
+		</a>
+	</div>
+
+	<!-- Three-Line Hamburger Button for Mobile -->
+	<button type="button" id="menu-toggle" aria-label="Open menu" onclick="toggleMobileMenu()">
+		&#9776;
+	</button>
+
+	<ul id="nav-links">
+		<li><a href="index.html">Home</a></li>
+		<li><a href="documents.html">Documents</a></li>
+		<li><a href="debates.html">Debates</a></li>
+		<li><a href="toolbox.html">Legal Toolbox</a></li>
+		<li><a href="rights.html">Your Rights</a></li>
+		<li><a href="contacts.html">Contacts</a></li>
+		<li><a href="the-team.html">The Team</a></li>
+	</ul>
+</nav>
 
 		<!-- Page Content -->
 		<div class="content-container">
