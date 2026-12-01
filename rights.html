@@ -248,8 +248,14 @@ Although some disagreed at first and only 10 of the amendments were actually rat
 </p>
 		</footer>
 
-	</body>
-		
-		
+	<script>
+			function toggleMobileMenu() {
+				const navList = document.getElementById('nav-links');
+				const btn = document.getElementById('menu-toggle');
+				navList.classList.toggle('open');
+				btn.innerHTML = navList.classList.contains('open') ? '&#10005;' : '&#9776;';
+			}
+		</script>
+
 	</body>
 </html>
