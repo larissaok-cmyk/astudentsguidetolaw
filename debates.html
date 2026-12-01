@@ -13,6 +13,44 @@
 				box-sizing: border-box;
 			}
 
+/* Lower Info Bar (Footer) */
+#bottom-bar {
+	max-width: 800px;
+	margin: 3em auto 0 auto;
+	padding: 1.5em 20px;
+	border-top: 1px solid #e0e0e0;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: center;
+	gap: 1em;
+	font-size: 0.85em;
+	color: #666666;
+	box-sizing: border-box;
+}
+#bottom-bar p {
+	margin: 0;
+}
+#bottom-bar .footer-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1.2em;
+}
+#bottom-bar a {
+	text-decoration: none !important;
+	color: #444444 !important;
+	font-weight: 600;
+	border-bottom: none !important;
+	transition: color 0.2s ease;
+}
+#bottom-bar a:hover {
+	color: #6B1D2F !important;
+}
+
+
+
+			
+
 			/* Top Navigation Bar Styles */
 			#top-bar {
 				position: fixed !important;
@@ -257,6 +295,13 @@
 				}
 			}
 		</script>
+<!-- Lower Info Bar -->
+		<footer id="bottom-bar">
+			<p>&copy; 2026 A Student's Guide to Law. All rights reserved.</p>
+			<p>&copy; Disclaimer: All published information is a nonpartisan statement of facts, presented objectively and without allegiance to any political party, faction, or ideological group. 
+</p>
+		</footer>
+
 
 	</body>
 </html>
