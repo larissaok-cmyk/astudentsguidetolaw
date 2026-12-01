@@ -410,7 +410,15 @@ Law can open many doors for you, and hopefully you will be able to pick. It is a
 
 	</body>
 
-
+<script>
+			function toggleMobileMenu() {
+				const navList = document.getElementById('nav-links');
+				const btn = document.getElementById('menu-toggle');
+				navList.classList.toggle('open');
+				btn.innerHTML = navList.classList.contains('open') ? '&#10005;' : '&#9776;';
+			}
+		</script>
+	
 		
 	</body>
 </html>
