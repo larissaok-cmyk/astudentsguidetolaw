@@ -64,17 +64,93 @@
 				padding: 20px;
 				box-sizing: border-box;
 			}
-			.article-card {
-				width: 100%;
-				max-width: 100%;
-				box-sizing: border-box;
-			}
-			.article-preview {
-				width: 100%;
-				box-sizing: border-box;
-			}
 			h1 {
 				color: #6B1D2F;
+			}
+
+			/* Horizontal Contact Cards Grid */
+			.contact-grid {
+				display: flex;
+				gap: 1.5em;
+				margin-top: 2em;
+				flex-wrap: wrap;
+			}
+			.contact-card {
+				flex: 1 1 220px;
+				border: 1px solid #e0e0e0;
+				border-radius: 8px;
+				background: #ffffff;
+				box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+				padding: 1.5em;
+				box-sizing: border-box;
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				text-align: center;
+				transition: transform 0.2s ease, box-shadow 0.2s ease;
+			}
+			.contact-card:hover {
+				transform: translateY(-3px);
+				box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+			}
+			.contact-logo-box {
+				width: 100px;
+				height: 100px;
+				background: #f2f2f2;
+				border-radius: 8px;
+				overflow: hidden;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				margin-bottom: 1em;
+			}
+			.contact-logo-box img {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				display: block;
+			}
+			.contact-card h3 {
+				margin: 0 0 0.4em 0;
+				font-size: 1.35em;
+				color: #333333;
+			}
+			.contact-card p.description {
+				margin: 0 0 1em 0;
+				font-size: 0.9em;
+				color: #666666;
+				line-height: 1.5;
+				flex-grow: 1;
+			}
+			.handle-box {
+				width: 100%;
+				background: #fafafa;
+				border: 1px solid #e0e0e0;
+				border-radius: 4px;
+				padding: 0.5em 0.75em;
+				font-size: 0.85em;
+				color: #444444;
+				margin-bottom: 1em;
+				box-sizing: border-box;
+				word-break: break-all;
+				user-select: all;
+			}
+			.visit-btn {
+				display: inline-block;
+				width: 100%;
+				padding: 0.65em 1em;
+				background-color: #6B1D2F;
+				color: #ffffff !important;
+				text-decoration: none !important;
+				border-bottom: none !important;
+				border-radius: 5px;
+				font-size: 0.9em;
+				font-weight: 600;
+				box-sizing: border-box;
+				transition: background-color 0.2s ease;
+			}
+			.visit-btn:hover {
+				background-color: #521423;
 			}
 		</style>
 	</head>
@@ -110,9 +186,53 @@
 
 			<!-- Main Title and Paragraph -->
 			<h1>Contacts and Other Websites:</h1>
-			<p style="margin-bottom: 0.5em; color: #000000;">x
+			<p style="margin-bottom: 0.5em; color: #000000;">
+				Connect with A Student's Guide to Law across our platforms, read upcoming newsletters, or reach out with questions and topic ideas!
 			</p>
 
+			<!-- Three Horizontal Contact Cards -->
+			<div class="contact-grid">
+
+				<!-- CARD 1: TIKTOK -->
+				<div class="contact-card">
+					<div class="contact-logo-box">
+						<img src="tiktok-logo.jpg" alt="TikTok Logo" />
+					</div>
+					<h3>TikTok</h3>
+					<p class="description">
+						Watch short videos breaking down legal concepts, debate tips, and student law resources.
+					</p>
+					<div class="handle-box">@yourtiktokhandle</div>
+					<a href="https://www.tiktok.com/@yourtiktokhandle" target="_blank" class="visit-btn">Visit Page</a>
+				</div>
+
+				<!-- CARD 2: EMAIL -->
+				<div class="contact-card">
+					<div class="contact-logo-box">
+						<img src="email-logo.jpg" alt="Email Logo" />
+					</div>
+					<h3>Email</h3>
+					<p class="description">
+						Have a question, collaboration idea, or suggestion for an article? Send us a message directly.
+					</p>
+					<div class="handle-box">your.email@example.com</div>
+					<a href="mailto:your.email@example.com" class="visit-btn">Send Email</a>
+				</div>
+
+				<!-- CARD 3: SUBSTACK -->
+				<div class="contact-card">
+					<div class="contact-logo-box">
+						<img src="substack-logo.jpg" alt="Substack Logo" />
+					</div>
+					<h3>Substack</h3>
+					<p class="description">
+						Subscribe to our newsletter to get new articles and deep dives delivered straight to your inbox.
+					</p>
+					<div class="handle-box">yoursubstack.substack.com</div>
+					<a href="https://yoursubstack.substack.com" target="_blank" class="visit-btn">Visit Page</a>
+				</div>
+
+			</div>
 
 		</div>
 	</body>
