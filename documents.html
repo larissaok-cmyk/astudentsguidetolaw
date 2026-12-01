@@ -12,138 +12,137 @@
 				font-family: Arial, sans-serif;
 				box-sizing: border-box;
 			}
-/* Lower Info Bar (Footer) */
-#bottom-bar {
-	max-width: 800px;
-	margin: 3em auto 0 auto;
-	padding: 1.5em 20px;
-	border-top: 1px solid #e0e0e0;
-	display: flex;
-	flex-wrap: wrap;
-	justify-content: space-between;
-	align-items: center;
-	gap: 1em;
-	font-size: 0.85em;
-	color: #666666;
-	box-sizing: border-box;
-}
-#bottom-bar p {
-	margin: 0;
-}
-#bottom-bar .footer-links {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 1.2em;
-}
-#bottom-bar a {
-	text-decoration: none !important;
-	color: #444444 !important;
-	font-weight: 600;
-	border-bottom: none !important;
-	transition: color 0.2s ease;
-}
-#bottom-bar a:hover {
-	color: #6B1D2F !important;
-}
-			/* Top Navigation Bar Styles */
-			/* Top Navigation Bar Styles */
-#top-bar {
-	position: fixed !important;
-	top: 0 !important;
-	left: 0 !important;
-	width: 100% !important;
-	height: 50px !important;
-	background-color: #ffffff !important;
-	box-shadow: 0 2px 10px rgba(0,0,0,0.15) !important;
-	z-index: 99999 !important;
-	display: flex !important;
-	align-items: center !important;
-	justify-content: space-between !important;
-	padding: 0 2em !important;
-	box-sizing: border-box;
-}
-#top-bar ul {
-	list-style: none !important;
-	margin: 0 !important;
-	padding: 0 !important;
-	display: flex !important;
-	flex-direction: row !important;
-	gap: 1.8em !important;
-}
-#top-bar li {
-	display: inline-block !important;
-	margin: 0 !important;
-	padding: 0 !important;
-	list-style: none !important;
-}
-#top-bar li::before {
-	display: none !important;
-}
-#top-bar a {
-	text-decoration: none !important;
-	font-weight: 600 !important;
-	font-size: 0.9em !important;
-	color: #444444 !important;
-	border-bottom: none !important;
-	letter-spacing: 0.5px !important;
-	transition: color 0.2s ease !important;
-}
-#top-bar a:hover {
-	color: #6B1D2F !important;
-}
-
-/* Hamburger Button (Hidden on Desktop) */
-#menu-toggle {
-	display: none;
-	background: none !important;
-	border: none !important;
-	font-size: 1.6em;
-	line-height: 1;
-	color: #6B1D2F;
-	cursor: pointer;
-	padding: 4px 8px;
-}
-
-/* Mobile Responsive Top Bar */
-@media screen and (max-width: 850px) {
-	#top-bar {
-		padding: 0 1.2em !important;
-	}
-	#menu-toggle {
-		display: block !important;
-	}
-	#top-bar ul {
-		display: none !important;
-		flex-direction: column !important;
-		position: absolute !important;
-		top: 50px !important;
-		left: 0 !important;
-		width: 100% !important;
-		background-color: #ffffff !important;
-		box-shadow: 0 6px 12px rgba(0,0,0,0.12) !important;
-		padding: 0.5em 0 !important;
-		gap: 0 !important;
-		border-top: 1px solid #eeeeee !important;
-	}
-	#top-bar ul.open {
-		display: flex !important;
-	}
-	#top-bar li {
-		display: block !important;
-		width: 100% !important;
-		text-align: left !important;
-	}
-	#top-bar ul a {
-		display: block !important;
-		padding: 0.85em 1.5em !important;
-		font-size: 1em !important;
-		border-bottom: 1px solid #f5f5f5 !important;
-	}
-	#top-bar li:last-child a {
-		border-bottom: none !important;
-	}
-}
+			/* Lower Info Bar (Footer) */
+			#bottom-bar {
+				max-width: 800px;
+				margin: 3em auto 0 auto;
+				padding: 1.5em 20px;
+				border-top: 1px solid #e0e0e0;
+				display: flex;
+				flex-wrap: wrap;
+				justify-content: space-between;
+				align-items: center;
+				gap: 1em;
+				font-size: 0.85em;
+				color: #666666;
+				box-sizing: border-box;
 			}
+			#bottom-bar p {
+				margin: 0;
+			}
+			#bottom-bar .footer-links {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 1.2em;
+			}
+			#bottom-bar a {
+				text-decoration: none !important;
+				color: #444444 !important;
+				font-weight: 600;
+				border-bottom: none !important;
+				transition: color 0.2s ease;
+			}
+			#bottom-bar a:hover {
+				color: #6B1D2F !important;
+			}
+			/* Top Navigation Bar Styles */
+			#top-bar {
+				position: fixed !important;
+				top: 0 !important;
+				left: 0 !important;
+				width: 100% !important;
+				height: 50px !important;
+				background-color: #ffffff !important;
+				box-shadow: 0 2px 10px rgba(0,0,0,0.15) !important;
+				z-index: 99999 !important;
+				display: flex !important;
+				align-items: center !important;
+				justify-content: space-between !important;
+				padding: 0 2em !important;
+				box-sizing: border-box;
+			}
+			#top-bar ul {
+				list-style: none !important;
+				margin: 0 !important;
+				padding: 0 !important;
+				display: flex !important;
+				flex-direction: row !important;
+				gap: 1.8em !important;
+			}
+			#top-bar li {
+				display: inline-block !important;
+				margin: 0 !important;
+				padding: 0 !important;
+				list-style: none !important;
+			}
+			#top-bar li::before {
+				display: none !important;
+			}
+			#top-bar a {
+				text-decoration: none !important;
+				font-weight: 600 !important;
+				font-size: 0.9em !important;
+				color: #444444 !important;
+				border-bottom: none !important;
+				letter-spacing: 0.5px !important;
+				transition: color 0.2s ease !important;
+			}
+			#top-bar a:hover {
+				color: #6B1D2F !important;
+			}
+
+			/* Hamburger Button (Hidden on Desktop) */
+			#menu-toggle {
+				display: none;
+				background: none !important;
+				border: none !important;
+				font-size: 1.6em;
+				line-height: 1;
+				color: #6B1D2F;
+				cursor: pointer;
+				padding: 4px 8px;
+			}
+
+			/* Mobile Responsive Top Bar */
+			@media screen and (max-width: 850px) {
+				#top-bar {
+					padding: 0 1.2em !important;
+				}
+				#menu-toggle {
+					display: block !important;
+				}
+				#top-bar ul {
+					display: none !important;
+					flex-direction: column !important;
+					position: absolute !important;
+					top: 50px !important;
+					left: 0 !important;
+					width: 100% !important;
+					background-color: #ffffff !important;
+					box-shadow: 0 6px 12px rgba(0,0,0,0.12) !important;
+					padding: 0.5em 0 !important;
+					gap: 0 !important;
+					border-top: 1px solid #eeeeee !important;
+				}
+				#top-bar ul.open {
+					display: flex !important;
+				}
+				#top-bar li {
+					display: block !important;
+					width: 100% !important;
+					text-align: left !important;
+				}
+				#top-bar ul a {
+					display: block !important;
+					padding: 0.85em 1.5em !important;
+					font-size: 1em !important;
+					border-bottom: 1px solid #f5f5f5 !important;
+				}
+				#top-bar li:last-child a {
+					border-bottom: none !important;
+				}
+			}
+
 			.content-container {
 				max-width: 800px;
 				margin: 40px auto;
@@ -167,37 +166,19 @@
 	<body>
 
 		<!-- Top Navigation Bar -->
-<nav id="top-bar">
-	<div class="logo-container">
-		<a href="index.html">
-			<img src="new logo.jpg" alt="Logo" style="height: 30px; width: auto; display: block;" />
-		</a>
-	</div>
-
-	<!-- Three-Line Hamburger Button for Mobile -->
-	<button type="button" id="menu-toggle" aria-label="Open menu" onclick="toggleMobileMenu()">
-		&#9776;
-	</button>
-
-	<ul id="nav-links">
-		<li><a href="index.html">Home</a></li>
-		<li><a href="documents.html">Documents</a></li>
-		<li><a href="debates.html">Debates</a></li>
-		<li><a href="toolbox.html">Legal Toolbox</a></li>
-		<li><a href="rights.html">Your Rights</a></li>
-		<li><a href="contacts.html">Contacts</a></li>
-		<li><a href="the-team.html">The Team</a></li>
-	</ul>
-</nav>
-
-		<!-- Top Navigation Bar -->
 		<nav id="top-bar">
 			<div class="logo-container">
 				<a href="index.html">
 					<img src="new logo.jpg" alt="Logo" style="height: 30px; width: auto; display: block;" />
 				</a>
 			</div>
-			<ul>
+
+			<!-- Three-Line Hamburger Button for Mobile -->
+			<button type="button" id="menu-toggle" aria-label="Open menu" onclick="toggleMobileMenu()">
+				&#9776;
+			</button>
+
+			<ul id="nav-links">
 				<li><a href="index.html">Home</a></li>
 				<li><a href="documents.html">Documents</a></li>
 				<li><a href="debates.html">Debates</a></li>
@@ -246,15 +227,15 @@
 				<!-- Visible Preview Section -->
 				<div class="article-preview" style="display: flex; align-items: center; padding: 1.5em; gap: 1.5em; flex-wrap: wrap;">
 					<div style="flex: 0 0 120px; height: 90px; background: #f2f2f2; border-radius: 4px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
-	<img src="100_0763.jpg" alt="Short description of the image" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
-</div>
+						<img src="100_0763.jpg" alt="Short description of the image" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+					</div>
 					<div style="flex: 1; min-width: 200px;">
 						<h3 style="margin: 0 0 0.4em 0; font-size: 1.2em; color: #333;">The Declaration of Independence (1776)</h3>
 						<p style="margin: 0; font-size: 0.9em; color: #666;">Article written by A Student's Guide to Law. Last updated: June 29, 2026</p>
 						<p style="margin: 0; font-size: 0.9em; color: #666;">The Declaration of Independence basically formally created the United States as a whole. Explore the historical context and its effects on our society.</p>
 					</div>
 					<div>
-						<button onclick="toggleArticle(this)" style="background: none; border: none; cursor: pointer; font-size: 1.2em; color: #6B1D2F; padding: 10px; transition: transform 0.3s ease;">
+						<button type="button" onclick="toggleArticle(this)" style="background: none; border: none; cursor: pointer; font-size: 1.2em; color: #6B1D2F; padding: 10px; transition: transform 0.3s ease;">
 							▼
 						</button>
 					</div>
@@ -295,22 +276,21 @@
 				</div>
 			</div><!-- End Article 1 -->
 
-
 			<!-- ================= ARTICLE 2: Articles of Confederation ================= -->
 			<div class="article-card" style="border: 1px solid #e0e0e0; border-radius: 8px; margin-bottom: 1.5em; overflow: hidden; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
 				
 				<!-- Visible Preview Section -->
 				<div class="article-preview" style="display: flex; align-items: center; padding: 1.5em; gap: 1.5em; flex-wrap: wrap;">
 					<div style="flex: 0 0 120px; height: 90px; background: #f2f2f2; border-radius: 4px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
-	<img src="article2docs.jpeg" alt="Short description of the image" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
-</div>
+						<img src="article2docs.jpeg" alt="Short description of the image" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+					</div>
 					<div style="flex: 1; min-width: 200px;">
 						<h3 style="margin: 0 0 0.4em 0; font-size: 1.2em; color: #333;">The Articles of Confederation (1776)</h3>
 						<p style="margin: 0; font-size: 0.9em; color: #666;">Article written by A Student's Guide to Law. Last updated: August 15, 2026</p>
 						<p style="margin: 0; font-size: 0.9em; color: #666;">The Articles of Confederation organized the U.S.'s government at the time and how the confederation would work. It had to be corrected, though!</p>
 					</div>
 					<div>
-						<button onclick="toggleArticle(this)" style="background: none; border: none; cursor: pointer; font-size: 1.2em; color: #6B1D2F; padding: 10px; transition: transform 0.3s ease;">
+						<button type="button" onclick="toggleArticle(this)" style="background: none; border: none; cursor: pointer; font-size: 1.2em; color: #6B1D2F; padding: 10px; transition: transform 0.3s ease;">
 							▼
 						</button>
 					</div>
@@ -370,22 +350,21 @@
 				</div>
 			</div><!-- End Article 2 -->
 
-
 			<!-- ================= ARTICLE 3: Federalist 51 ================= -->
 			<div class="article-card" style="border: 1px solid #e0e0e0; border-radius: 8px; margin-bottom: 1.5em; overflow: hidden; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
 				
 				<!-- Visible Preview Section -->
-					<div class="article-preview" style="display: flex; align-items: center; padding: 1.5em; gap: 1.5em; flex-wrap: wrap;">
+				<div class="article-preview" style="display: flex; align-items: center; padding: 1.5em; gap: 1.5em; flex-wrap: wrap;">
 					<div style="flex: 0 0 120px; height: 90px; background: #f2f2f2; border-radius: 4px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
-	<img src="article3docs.jpeg" alt="Short description of the image" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
-</div>
+						<img src="article3docs.jpeg" alt="Short description of the image" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+					</div>
 					<div style="flex: 1; min-width: 200px;">
 						<h3 style="margin: 0 0 0.4em 0; font-size: 1.2em; color: #333;">Federalist 51 by James Madison</h3>
 						<p style="margin: 0; font-size: 0.9em; color: #666;">Article written by A Student's Guide to Law. Last updated: November 15, 2026</p>
 						<p style="margin: 0; font-size: 0.9em; color: #666;">When the Articles of Confederation were drafted and ratified new problems and debates emerged.</p>
 					</div>
 					<div>
-						<button onclick="toggleArticle(this)" style="background: none; border: none; cursor: pointer; font-size: 1.2em; color: #6B1D2F; padding: 10px; transition: transform 0.3s ease;">
+						<button type="button" onclick="toggleArticle(this)" style="background: none; border: none; cursor: pointer; font-size: 1.2em; color: #6B1D2F; padding: 10px; transition: transform 0.3s ease;">
 							▼
 						</button>
 					</div>
@@ -439,19 +418,20 @@
 				
 				if (content.style.display === 'none' || content.style.display === '') {
 					content.style.display = 'block';
-					button.style.transform = 'rotate(180deg)'; // Flips arrow upward when open
+					button.style.transform = 'rotate(180deg)';
 				} else {
 					content.style.display = 'none';
-					button.style.transform = 'rotate(0deg)'; // Flips arrow back down when closed
+					button.style.transform = 'rotate(0deg)';
 				}
 			}
 		</script>
-<!-- Lower Info Bar -->
+
+		<!-- Lower Info Bar -->
 		<footer id="bottom-bar">
 			<p>&copy; 2026 A Student's Guide to Law. All rights reserved.</p>
-			<p>&copy; Disclaimer: All published information is a nonpartisan statement of facts, presented objectively and without allegiance to any political party, faction, or ideological group. 
-.</p>
+			<p>Disclaimer: All published information is a nonpartisan statement of facts, presented objectively and without allegiance to any political party, faction, or ideological group.</p>
 		</footer>
+
 		<script>
 			function toggleMobileMenu() {
 				const navList = document.getElementById('nav-links');
