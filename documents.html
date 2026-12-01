@@ -392,5 +392,14 @@
 			<p>&copy; Disclaimer: All published information is a nonpartisan statement of facts, presented objectively and without allegiance to any political party, faction, or ideological group. 
 .</p>
 		</footer>
+		<script>
+			function toggleMobileMenu() {
+				const navList = document.getElementById('nav-links');
+				const btn = document.getElementById('menu-toggle');
+				navList.classList.toggle('open');
+				btn.innerHTML = navList.classList.contains('open') ? '&#10005;' : '&#9776;';
+			}
+		</script>
+
 	</body>
 </html>
