@@ -10,7 +10,10 @@
 				padding-top: 80px !important;
 				padding-bottom: 40px !important;
 				font-family: Arial, sans-serif;
+				box-sizing: border-box;
 			}
+
+			/* Top Navigation Bar Styles */
 			#top-bar {
 				position: fixed !important;
 				top: 0 !important;
@@ -22,8 +25,9 @@
 				z-index: 99999 !important;
 				display: flex !important;
 				align-items: center !important;
-				justify-content: flex-end !important;
+				justify-content: space-between !important;
 				padding: 0 2em !important;
+				box-sizing: border-box;
 			}
 			#top-bar ul {
 				list-style: none !important;
@@ -33,44 +37,248 @@
 				flex-direction: row !important;
 				gap: 1.8em !important;
 			}
+			#top-bar li {
+				display: inline-block !important;
+				margin: 0 !important;
+				padding: 0 !important;
+				list-style: none !important;
+			}
+			#top-bar li::before {
+				display: none !important;
+			}
 			#top-bar a {
 				text-decoration: none !important;
 				font-weight: 600 !important;
 				font-size: 0.9em !important;
 				color: #444444 !important;
+				border-bottom: none !important;
+				letter-spacing: 0.5px !important;
+				transition: color 0.2s ease !important;
 			}
 			#top-bar a:hover {
 				color: #6B1D2F !important;
 			}
-           .content-container {
-               max-width: 800px;
-               margin: 40px auto;
-               padding: 20px;
-           }
-           h1 {
-               color: #6B1D2F;
-           }
+			.content-container {
+				max-width: 800px;
+				margin: 40px auto;
+				padding: 20px;
+				box-sizing: border-box;
+			}
+			.article-card {
+				width: 100%;
+				max-width: 100%;
+				box-sizing: border-box;
+			}
+			.article-preview {
+				width: 100%;
+				box-sizing: border-box;
+			}
+			h1 {
+				color: #6B1D2F;
+			}
 		</style>
 	</head>
 	<body>
 
 		<!-- Top Navigation Bar -->
 		<nav id="top-bar">
+			<div class="logo-container">
+				<a href="index.html">
+					<img src="new logo.jpg" alt="Logo" style="height: 30px; width: auto; display: block;" />
+				</a>
+			</div>
 			<ul>
 				<li><a href="index.html">Home</a></li>
 				<li><a href="documents.html">Documents</a></li>
 				<li><a href="debates.html">Debates</a></li>
 				<li><a href="toolbox.html">Legal Toolbox</a></li>
 				<li><a href="rights.html">Your Rights</a></li>
+				<li><a href="contacts.html">Contacts</a></li>
+				<li><a href="the-team.html">The Team</a></li>
 			</ul>
 		</nav>
 
-        <!-- Page Content -->
-        <div class="content-container">
-            <h1>Section Page</h1>
-            <p>This page is currently under construction. Check back soon for all articles in this category!</p>
-            <p><a href="index.html">&larr; Back to Home</a></p>
-        </div>
+		<!-- Page Content -->
+		<div class="content-container">
+
+			<!-- Banner -->
+			<div class="banner-container" style="width: 100%; height: 250px; margin-bottom: 2em; border-radius: 4px; overflow: hidden;">
+				<a href="#" style="display: block; width: 100%; height: 100%;">
+					<img src="london.jpeg" alt="Banner Image" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+				</a>
+			</div>
+
+			<!-- Main Title and Paragraph -->
+			<h1>Your Legal Toolbox</h1>
+			<p style="margin-bottom: 0.5em; color: #000000;">
+		A guide to building arguments, analyze evidence, learn legal vocabulary, debate etiquette, fun facts and skills you should explore! 
+			</p>
+
+			<!-- ARTICLE 1 -->
+			<div class="article-card" style="border: 1px solid #e0e0e0; border-radius: 8px; margin-bottom: 1.5em; overflow: hidden; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+					<div class="article-preview" style="display: flex; align-items: center; padding: 1.5em; gap: 1.5em; flex-wrap: wrap;">
+					<div style="flex: 0 0 120px; height: 90px; background: #f2f2f2; border-radius: 4px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+	<img src="article1deb.jpeg" alt="Article1" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+</div>
+
+					<div style="flex: 1; min-width: 200px;">
+						<h3 style="margin: 0 0 0.4em 0; font-size: 1.2em; color: #333;">How Are Laws Made?</h3>
+						<p style="margin: 0; font-size: 0.9em; color: #666;">Written by A Student's Guide to Law. Last updated: July 15, 2026</p>
+						<p style="margin: 0; font-size: 0.9em; color: #666;">Those rules that protect and mantain order in our society didn't simply just appear. They passed through multiple processes and hours of debates for a reason.</p>
+					</div>
+
+					<div>
+						<button type="button" onclick="toggleArticle(this)" style="background: none; border: none; cursor: pointer; font-size: 1.2em; color: #6B1D2F; padding: 10px; transition: transform 0.3s ease;">
+							▼
+						</button>
+					</div>
+				</div>
+
+				<div class="article-content" style="display: none; padding: 0 1.5em 1.5em 1.5em; border-top: 1px solid #f0f0f0; background: #fafafa;">
+					<p style="margin-top: 1em; color: #444; line-height: 1.6;">Let's think of the law-making process as baking a cake. The chef of this procedure is the legislative branch of the government, AKA the Congress (in the U.S.). The branch is in charge of creating laws. The Congress is made up of both the Senate and the House of Representatives.
+					</p>
+					<p style="margin-top: 1em; color: #444; line-height: 1.6;">The first draft of a law is a bill. Think of the bill as the first try of your baked and decorated cake. A bill can be proposed by a United States Senate or House of Representatives member, during an election of a congressional candidate, or by people/citizen groups by talking to a member of Congress that represents them.
+					</p>
+                <p style="margin-top: 1em; color: #444; line-height: 1.6;">To know what member of Congress represents you, you can look at online resources like the Congress Member Directory and the House of Representatives finder on your web browser app. Each U.S. state has two Senators and at least one House of Representatives representative. 
+				</p>
+<p style="margin-top: 1em; color: #444; line-height: 1.6;">Now, the first try of the cake may need some changes and/or improvements, so it is sent and assigned to a committee to do some research, make said changes and voting.</p>
+<p style="margin-top: 1em; color: #444; line-height: 1.6;">The assigned committee is decided by the subject that the bill addresses. Sometimes, if a bill has many subject matters, the Speaker (of the House of Representatives) can assign it to multiple committees. However, one will be decided as the primary committee. The committee then makes some changes and prepares the bill to be voted on to whether send it to the full chamber.</p>
+<p style="margin-top: 1em; color: #444; line-height: 1.6;">In other words, the cake will be reviewed by some experts, some changes may be made to it and the final result is voted on to send it to even bigger experts. 
+</p>
+					<p style="margin-top: 1em; color: #444; line-height: 1.6;">The other experts, the chambers, are the entire legislative body. The bill goes to the House of Representatives to be debated on. A rules committee sets the time and way the bill will be debated. Representatives have a time limit for debates. The House of Representatives needs a majority vote to pass the final debated version of their bill (Currently, 218 out of 435 members).</p>
+     <p style="margin-top: 1em; color: #444; line-height: 1.6;">The bill also goes to the Senate, where it goes through a more extensive process of debating prior to the vote, because the Senate has no time limit on debates. For the Senate to finally give the green light for the bill to be voted, the Senate Majority Leader makes a "Motion to Proceed". The bill needs a majority vote to pass it. Sometimes, the Senate has endless debates (filibusters), which can be passed to forced vote by a cloture, which requires a higher simple majority (3/5 majority). 
+	 </p>
+		 <p style="margin-top: 1em; color: #444; line-height: 1.6;">We're almost there! Now, both chambers need to agree on one version of the bill. Maybe the Senate prefers a chocolate icing with strawberries on top, and the House thinks blueberries on top is a better fit for the cake. Sometimes this whole process between the chambers takes a long time as well, because they can't agree on the single version of the bill.</p>
+ <p style="margin-top: 1em; color: #444; line-height: 1.6;">Once it is finally done, meaning that both chambers have agreed on a single version of the bill, no changes are allowed at this point. The final version of your cake is sent to the president to approve. The president can now either sign the bill, give the green light, or veto it (deny it). 
+ </p>
+ <p style="margin-top: 1em; color: #444; line-height: 1.6;">The Congress can usually override this veto by passing the bill again through the House and the Senate in a similar process of debate based on the president's reasons for vetoing it. Each chamber needs a 2/3 supermajority vote, first the originating chamber (the one the bill came from first) and the second one as well. Once they both agree again on a single version with the 2/3 majority vote, the bill can now become a law without the president's signature (Astbury, 2024).</p>					
+<p style="margin-top: 1em; color: #444; line-height: 1.6;">Another way the president can veto a law is using a pocket veto. If the president doesn't sign off a bill and it remains like that during the 10 day period (excluding Sundays) that the president has for either signing or not a bill and Congress permanently adjourns its annual session during these 10 days, the bill automatically dies.  The bill now has to be reintroduced, from the first step, in the next session. This can take a long time, because it restarts the process completely. 
+</p>
+					<p style="margin-top: 1em; color: #444; line-height: 1.6;">
+						Thank you for reading, and explore more if you wish to!<br>
+						The sources I used to write this are available down below, take a peek 👀
+					</p>
+					<ul style="margin-top: 0.5em; padding-left: 20px;">
+						<li style="color: #000000; margin-bottom: 0.4em;">Astbury, T. (2024, September 10). Q&A: Who can override a veto? eScribe Meetings. https://www.escribemeetings.com/blog/override-veto/</li>
+						<li style="color: #000000; margin-bottom: 0.4em;">Library of Congress. (n.d.). Congress.gov. U.S. Congress. Retrieved November 30, 2026, from https://www.congress.gov</li>
+						<li style="color: #000000; margin-bottom: 0.4em;">Scotsman Guide. (n.d.). Home. Retrieved November 30, 2026, from https://www.scotsmanguide.com</li>
+						<li style="color: #000000; margin-bottom: 0.4em;">U.S. House of Representatives. (n.d.). House.gov. Retrieved November 30, 2026, from https://www.house.gov</li>
+					</ul>
+				</div>
+			</div>
+
+			<!-- ARTICLE 2 -->
+			<div class="article-card" style="border: 1px solid #e0e0e0; border-radius: 8px; margin-bottom: 1.5em; overflow: hidden; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+				<div class="article-preview" style="display: flex; align-items: center; padding: 1.5em; gap: 1.5em; flex-wrap: wrap;">
+					<div style="flex: 0 0 120px; height: 90px; background: #f2f2f2; border-radius: 4px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+	<img src="article2deb.jpeg" alt="Short description of the image" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+</div>
+
+
+					<div style="flex: 1; min-width: 200px;">
+						<h3 style="margin: 0 0 0.4em 0; font-size: 1.2em; color: #333;">Help Me Argue in a Debate!</h3>
+						<p style="margin: 0; font-size: 0.9em; color: #666;">Written by A Student's Guide to Law. Last updated: June 21, 2026</p>
+						<p style="margin: 0; font-size: 0.9em; color: #666;">If you’re starting or having trouble with argumentation, which is perfectly normal and happens to anyone, these tips can help you get better. 
+</p>
+					</div>
+
+					<div>
+						<button type="button" onclick="toggleArticle(this)" style="background: none; border: none; cursor: pointer; font-size: 1.2em; color: #6B1D2F; padding: 10px; transition: transform 0.3s ease;">
+							▼
+						</button>
+					</div>
+				</div>
+
+				<div class="article-content" style="display: none; padding: 0 1.5em 1.5em 1.5em; border-top: 1px solid #f0f0f0; background: #fafafa;">
+					<p style="margin-top: 1em; color: #444; line-height: 1.6;">
+						I have researched through multiple sources and ideas to give you the best advice I can. I, for example, used to be really shy at arguing. I once participated in a debate and while my head was overflowing with ideas and things to say, I couldn’t put words to a single one. I was nervous and anxious of the unknown. I kept thinking of the ways I could be misunderstood and just scared of sounding plainly dumb. 
+					</p>
+					<p style="margin-top: 1em; color: #444; line-height: 1.6;">
+						But with a little bit more practice and thanks to these tips, I’ve gotten much better at it. I hope this helps you! 
+					</p>
+		
+					
+					<h3 style="margin-top: 1em; color: #444; line-height: 1.6;">I want to argue, but I'm too shy... (most tips are taken from Quora sources):</h3>
+					<p style="margin-top: 1em; color: #444; line-height: 1.6;">
+					For many of us, arguing in front of a lot of people seems almost impossible. 
+					</p>
+						<p style="margin-top: 1em; color: #444; line-height: 1.6;">
+							One of the most fundamental skills to face yourself against your self-consciousness is practicing. 
+The more you practice, the easier it’s going to be. Almost like routine. For practicing tips, you can check the next topic. 
+						</p>
+					<p style="margin-top: 1em; color: #444; line-height: 1.6;">
+						Another thing that can be really helpful is writing notes before the debate. Don’t do the mistake I did though! On my first debate, I wrote loooong notes instead of relying a little bit more on quick responses and ideas that came to my head. This made me more nervous because I kept checking my papers instead of thinking by myself. Write simple key phrases so that you can still think for yourself and refute more quickly and with wit. 
+					</p>
+			<p style="margin-top: 1em; color: #444; line-height: 1.6;">
+When debating, keep in mind you have to learn to handle criticism.
+It is extremely fundamental. Let go of that fear of being criticized for saying something maybe dumb or irrelevant. It can happen, and if it does, you can move on. Easier said than done, I know, but try your best to keep that in mind. Remember debating is a way of self-expression, let yourself be free to the extent that you won’t compromise yourself. </p>
+        <p style="margin-top: 1em; color: #444; line-height: 1.6;">When you’re presenting the introduction or debating, remember to breathe and take pauses when speaking. This can help improve the flow of your words. It sounds so simple and logical, but I have stumbled across moments where I catch myself speaking really fast without realizing and either holding my breath or breathing too fast. These can act as a “false suffocation alarm” as Donald Klein named them. Not controlling your breath can cause more panic and anxiety. 
+		</p>
+		<p style="margin-top: 1em; color: #444; line-height: 1.6;">The people factor: 
+When I first began debating, I got nervous in front of my opponents. I would look at their faces and felt scared of them, of what they could say or think. I thought I was just a beginner and knew nothing compared to them. I got around this by focusing on the fact that you are against an idea, not the group of debaters. Your mind can sometimes wander and fixate itself on debating against the group, but keep it in check by reminding yourself that both groups are debating, usually equally nervous as you, against an idea. Mind the facts and logic. If you know your position, you can argue. </p>
+			
+		<h3 style="margin-top: 1em; color: #444; line-height: 1.6;">I want to argue, but I get nervous...</h3>		
+					<p style="margin-top: 1em; color: #444; line-height: 1.6;">Being nervous when arguing is very normal, but learning to control it and not show yourself as nervous is very important to maintain your image and talk clearly.
+					</p>
+					<p style="margin-top: 1em; color: #444; line-height: 1.6;">The first tip I’d like to give you is practicing beforehand. Give your speeches under time pressure to simulate the real feeling of the real debate. Give yourself a small amount of time to prepare yourself for your practice debate, because in your real one it’ll be like that. 
+					</p>
+					<p style="margin-top: 1em; color: #444; line-height: 1.6;">Also, you can try assembling speeches and arguments for your opponent, preparing for what they might say. While you’re doing your practice debate, record yourself to point out your mistakes and what you could’ve done better. 
+Keep practicing like that and you’ll feel more prepared and less nervous during your real debate. </p>
+				<p style="margin-top: 1em; color: #444; line-height: 1.6;">Another tip that can help you is immersing yourself. Watch videos of people debating intensely, take notes, and compare yourself to these good debaters to learn from them (NSD Debate Camp, 2026)</p>	
+				<h3 style="margin-top: 1em; color: #444; line-height: 1.6;">I want to argue, but I get mentally blocked...</h3>
+<p style="margin-top: 1em; color: #444; line-height: 1.6;">Getting mentally blocked usually happens because of a mix of anxiety, nervousness, and not organizing your thoughts. 
+Remember the tip we learned from the first section, to breathe slowly and deeply. Focus entirely on your breathing for a second if you feel like your mind went blank. This can help ideas flow back because of the small break you took from thoughts happening quickly.</p>
+<p style="margin-top: 1em; color: #444; line-height: 1.6;">Lower the stakes by thinking of small wins: focus on getting one question out. Focus on getting one argument out. Don’t look at the long run, at the future. At the “in a minute I’ll say this, once I gather myself a bit more” you may never get there! 
+You can go back to your strongest point, if you got blocked mid-talking, or ask for an analysis of their idea to catch what you felt you could refute before your mind went blank: “What is the underlying reasoning of their argument?”. 
+You can also focus on a single weak leap on a speech and expose it instead of thinking of everything they said, it can make it easier to make your point. 
+</p>
+<p style="margin-top: 1em; color: #444; line-height: 1.6;">Lastly, you can add filler transitional words, like saying “I understand your point, let’s break it down” to gather the information from the bottom up and remember what you wanted to say. 
+</p>
+ <h3 style="margin-top: 1em; color: #444; line-height: 1.6;">I want to argue, but I don't know how to get my point across...</h3>
+		<p style="margin-top: 1em; color: #444; line-height: 1.6;">You may have your ideas in mind, but you need ways to make it more spiky and surprising. Here are some tips to better the way you argue in general: 
+Implementing rhetorical devices you probably learnt in high school can help your points seem more clever and sharp (NSD Debate Camp, 2026)</p>			
+		<p style="margin-top: 1em; color: #444; line-height: 1.6;">When I say rhetorical devices, I mean adding:</p>
+			<p style="margin-top: 1em; color: #444; line-height: 1.6;">
+	<ul style="margin-top: 0.5em; padding-left: 20px;">
+<li style="color: #000000; margin-bottom: 0.4em;">Rhetorical questioning: “Are we not going to do anything about this?!” Obvious questions that help your argument.</li>
+<li style="color: #000000; margin-bottom: 0.4em;">Analogies: Compare your argument to something simple and different. Like saying “Not building profit from this would be like throwing money in the trash.”</li>
+<li style="color: #000000; margin-bottom: 0.4em;">List 3 things sequentially so that they can be easy to remember: “Recycling saves resources, cuts landfill trash and lowers pollution.</li>
+	 </ul>		
+<p style="margin-top: 1em; color: #444; line-height: 1.6;">A good idea is to tell small stories to put an imagery in your point to make it easier and more memorable. “Overconsumption of clothes causes a huge amount of them being thrown away and wasted in landfills, when they could instead serve as clothing to many homeless people.” 
+Finally, use strong words when arguing and give a clear contrast between “good” and “bad” or “before” and “after”. 
+</p>
+<p style="margin-top: 1em; color: #444; line-height: 1.6;">Thank you for reading this article. If you feel it helped you get better at debating, support me by following my TikTok page & Substack for upcoming articles I will work on.  
+</p>
+
+					
+					<h3 style="margin-top: 1em; color: #444; line-height: 1.6;">Sources:</h3>
+ <p style="margin-top: 1em; color: #444; line-height: 1.6;">
+	<ul style="margin-top: 0.5em; padding-left: 20px;">
+<li style="color: #000000; margin-bottom: 0.4em;">Easley, L. (2024, December 12). From shy to confident: How debate helps students find their voice. Logic Bird. https://www.logic-bird.com/post/from-shy-to-confident-how-debate-helps-students-find-their-voice</li>
+<li style="color: #000000; margin-bottom: 0.4em;">Kyros.ai College Counseling Team. (2025, August 17). Unlocking clarity: How to proofread and edit for conciseness in your essays. Kyros.ai. https://www.kyros.ai/blog/unlocking-clarity-how-to-proofread-and-edit-for-conciseness-in-your-essays-3117</li>
+<li style="color: #000000; margin-bottom: 0.4em;">National Symposium for Debate. (n.d.). 6 proven tips to help you learn how to debate better. https://www.nsdebatecamp.com/learn-how-to-debate</li>
+<li style="color: #000000; margin-bottom: 0.4em;">Twinkl. (n.d.). Rhetorical devices in persuasive writing. Retrieved November 30, 2026, from https://www.twinkl.co.nz/teaching-wiki/rhetorical-devices-in-persuasive-writing</li>
+	 </ul>
+					
+				</div>
+			</div>
+
+		</div>
+
+		<script>
+			function toggleArticle(button) {
+				const card = button.closest('.article-card');
+				const content = card.querySelector('.article-content');
+				
+				if (content.style.display === 'none' || content.style.display === '') {
+					content.style.display = 'block';
+					button.style.transform = 'rotate(180deg)';
+				} else {
+					content.style.display = 'none';
+					button.style.transform = 'rotate(0deg)';
+				}
+			}
+		</script>
 
 	</body>
 </html>
